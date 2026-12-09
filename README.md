@@ -14,6 +14,6 @@
 用 $story-of-civilization-video 继续制作下一幕，沿用第一幕的旁白音色。
 ```
 
-公开仓库提供制作规范。续作时，从自己的项目中提供分镜、口播稿、已定版的参考音色和素材。
+公开仓库提供制作规范。续作时，从自己的项目中提供口播稿、已有分镜（若有）、已定版的参考音色和素材。
 
-[制作规范](skills/story-of-civilization-video/SKILL.md) · [地图镜头与同步对比](skills/story-of-civilization-video/references/maps.md)
+[制作规范](skills/story-of-civilization-video/SKILL.md) · [Neon 逐镜头分镜写作模板](skills/story-of-civilization-video/references/neon-storyboard.md) · [地图镜头与同步对比](skills/story-of-civilization-video/references/maps.md)
