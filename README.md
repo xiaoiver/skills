@@ -1,0 +1,19 @@
+# 《文明的故事》视频制作 Skill
+
+把《苏美尔》前三幕定下来的做法带到下一幕。适用于用 OpenMontage 制作中文历史纪录短片，也适用于单独修改地图、题卡、旁白或导出一幕。
+
+在 Codex 中发送以下请求即可安装。
+
+```text
+请安装这个 skill：https://github.com/xiaoiver/story-of-civilization-video/tree/main/skills/story-of-civilization-video
+```
+
+安装后，在已有制作工程中可以这样使用。
+
+```text
+用 $story-of-civilization-video 继续制作下一幕，沿用第一幕的旁白音色。
+```
+
+公开仓库提供制作规范。续作时，从自己的项目中提供分镜、口播稿、已定版的参考音色和素材。
+
+[制作规范](skills/story-of-civilization-video/SKILL.md) · [地图镜头与同步对比](skills/story-of-civilization-video/references/maps.md)
