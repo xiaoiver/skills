@@ -5,6 +5,8 @@
 - **首次定位文明**。先让观众在完整地球上认出大陆和目标区域；推进到区域后，让海湾、河流或海岸等地貌接过定位作用。接近城邦分布图时，保持目标地物的位置和尺度连续，再随口播显出城名。
 - **已进入当地叙事**。直接用区域图或城邦图。需要提醒方位时，可像第三幕那样加西亚角图，框出主图首帧的实际地理范围。城邦争衡、商路与势力变化放在主图表达。
 
+在整集分镜中记下重要古城、遗址的首次口播位置，跨幕沿用。区域图先给出河流、海岸或邻近地区作为参照，听到地名时点亮遗址；实物或发掘动作需要持续可见时，可在留白处叠小图。《亚述》第一幕在“伊拉克北部”入图，在“尼姆鲁德”亮点，留出刷子扫过石翼的位置。
+
 ## 制作全球推进镜头
 
 使用 `remotion-maps` 的 MapLibre 方案。定版用 MapLibre GL JS 的球形投影，底图为本地 Natural Earth II 地形晕渲及海岸、水系矢量数据，渲染可离线使用这些素材，无需地图服务 key。[MapLibre 球形投影示例](https://maplibre.org/maplibre-gl-js/docs/examples/display-a-globe-with-a-vector-map/) · [Natural Earth II](https://www.naturalearthdata.com/downloads/50m-raster-data/50m-natural-earth-2/)
