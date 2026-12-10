@@ -1,0 +1,4 @@
+interface:
+  display_name: "文明的故事 · 历史纪录短片"
+  short_description: "沿用系列旁白、情景重现、地图与字体，按分镜配乐混音，制作分幕成片及横竖封面"
+  default_prompt: "用 $story-of-civilization-video 按已定音色和字体制作《文明的故事》的下一幕。"
