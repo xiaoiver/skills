@@ -1,0 +1,4 @@
+interface:
+  display_name: "原片影视解说剪辑"
+  short_description: "从原片选镜与解说配音到章节连播、双比例封面和小红书文案"
+  default_prompt: "用 $film-commentary-editing 把我提供的电影剪成横版解说，沿用已经确认的章节和原声风格。"
