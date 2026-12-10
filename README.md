@@ -22,4 +22,4 @@ ln -s "$PWD/film-commentary-editing" "$skill_dir/film-commentary-editing"
 
 打开新的 Codex 对话，试试「用 `$film-commentary-editing` 把我提供的电影剪成横版解说。先做开篇，保留人物第一次打电话时的停顿。」
 
-剪辑需要可读取的原片和可用的剪辑工具。配音服务、字体和剪辑软件可以按项目选择。
+开始剪片前，可按本次任务核对媒体工具、字幕和配音条件。[依赖与环境](film-commentary-editing/SKILL.md#依赖与环境)
