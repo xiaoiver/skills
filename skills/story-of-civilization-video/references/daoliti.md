@@ -1,6 +1,6 @@
 # 获取阿里妈妈刀隶体
 
-片名和幕标题使用 Alimama DaoLiTi Regular。续作时优先用原制作工程选定的 TTF，这样旧片和新片的笔形、字距和占幅可以一致。
+金环片头的「文明的故事」、封面与正片的独立片名、各幕主标题使用 Alimama DaoLiTi Regular。续作时优先用原制作工程选定的 TTF，这样旧片和新片的笔形、字距和占幅可以一致。
 
 - 已有字体时，将原版 TTF 的路径传给 `scripts/resolve_daoliti.py --local <字体路径>`。在自己的 skill 副本中长期复用时，也可存为 `assets/fonts/AlimamaDaoLiTi-Regular.ttf`，该本地文件已加入 Git 忽略规则。
 - 新机器上，从制作工程运行 `python3 <skill目录>/scripts/resolve_daoliti.py`。脚本从阿里巴巴字体平台的官方源下载原版 TTF，核对 SHA-256，缓存在当前工程的 `work/fonts`，输出可供标题渲染器读取的绝对路径。可用 `--cache-dir` 指定缓存。也可直接到官方平台选择「阿里妈妈刀隶体」。[阿里巴巴字体平台](https://www.alibabafonts.com/#/more)
