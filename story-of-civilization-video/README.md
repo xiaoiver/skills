@@ -5,10 +5,10 @@
 在 Codex 中发送以下请求即可安装。
 
 ```text
-请安装这个 skill：https://github.com/xiaoiver/story-of-civilization-video/tree/main/skills/story-of-civilization-video
+请安装这个 skill：https://github.com/xiaoiver/skills/tree/main/story-of-civilization-video
 ```
 
-分幕剪辑使用 OpenMontage，声音制作与检查使用 Earshot，地图动画使用 Remotion Maps。安装入口和检查方式见[制作依赖](skills/story-of-civilization-video/SKILL.md#制作依赖)。
+分幕剪辑使用 OpenMontage，声音制作与检查使用 Earshot，地图动画使用 Remotion Maps。安装入口和检查方式见[制作依赖](SKILL.md#制作依赖)。
 
 安装后，在已有制作工程中可以这样使用。
 
@@ -24,4 +24,4 @@
 
 公开仓库提供制作规范。续作时，从自己的项目中提供口播稿、已有分镜（若有）、已定版的参考音色和素材。
 
-[制作规范](skills/story-of-civilization-video/SKILL.md) · [刀隶体获取说明](skills/story-of-civilization-video/references/daoliti.md) · [Neon 逐镜头分镜写作模板](skills/story-of-civilization-video/references/neon-storyboard.md) · [地图镜头与同步对比](skills/story-of-civilization-video/references/maps.md) · [系列封面制作规范](skills/story-of-civilization-video/references/covers.md)
+[制作规范](SKILL.md) · [刀隶体获取说明](references/daoliti.md) · [Neon 逐镜头分镜写作模板](references/neon-storyboard.md) · [地图镜头与同步对比](references/maps.md) · [系列封面制作规范](references/covers.md)
