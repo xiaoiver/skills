@@ -1,6 +1,8 @@
 ---
 name: story-of-civilization-video
 description: 制作、续作或修改《文明的故事》系列中文历史纪录短片。用于 Neon 写作逐镜头动态分镜与素材执行表，以及在 OpenMontage 中沿用已定旁白音色、HappyWan 情景重现、分幕配乐与混音、字体与地图规范，制作分幕成片或比较局部改版，也用于制作每集的 4:3 横版和 3:4 竖版封面。
+metadata:
+  dependencies: "openmontage, earshot, remotion-maps"
 ---
 
 # 《文明的故事》系列制作
@@ -10,6 +12,16 @@ description: 制作、续作或修改《文明的故事》系列中文历史纪�
 制作分幕视频时，先定位本集分镜、口播稿、上一幕定版和可编辑工程。项目中若提供了 YouMind 分镜与口播，按当前版本取材。对齐幕号、分镜号、全片时间码与本幕起点。用 OpenMontage 的纪录片蒙太奇流程，在原 Remotion 时间线上续作。局部换镜优先复用已定版的音轨、字幕和下游镜头。
 
 遇到「旁白太空」「换首曲子」「沿用上幕配乐」或需要做声音分轨时，读取[分幕配乐与声音剪辑](references/soundtrack.md)。先在录好的旁白上找入乐、退乐和留白的位置，再选录音、定混音。
+
+## 制作依赖
+
+按本次要做的镜头或音轨准备相应工具。单做分镜或封面时可直接进入对应章节。
+
+| 依赖 | 何时使用 | 安装与检查 |
+| --- | --- | --- |
+| OpenMontage | 分幕剪辑、接续 Remotion 时间线、导出成片。 | 按上游说明运行 `make setup`。从 OpenMontage 仓库读取 `CODEX.md`，确认纪录片流程 `pipeline_defs/documentary-montage.yaml` 可用。[OpenMontage](https://github.com/OpenMontageInc/OpenMontage) |
+| Earshot | 制作脚步、水流等环境音效，测量旁白电平，比较混音版本。 | 安装上游 `skills/earshot` 及同仓库的 CLI。声音分析使用 `listen` 扩展。用 `earshot doctor` 检查依赖，用 `earshot measure "旁白.wav"` 试测素材。[Earshot 安装说明](https://github.com/Leonxlnx/earshot#install) |
+| Remotion Maps | 制作地球推进、区域定位与历史版图动效。全球推进沿用 MapLibre 方案。 | 用 `npx skills add remotion-dev/skills --skill remotion-maps` 安装地图技能。确认其中的 `techniques/maplibre/TECHNIQUE.md` 可读，再按[本系列地图规范](references/maps.md)试渲染定位镜头。[Remotion Maps](https://github.com/remotion-dev/skills/tree/main/skills/remotion-maps) |
 
 ## 用 Neon 写「逐镜头动态分镜与素材执行表」
 

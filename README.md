@@ -8,6 +8,8 @@
 请安装这个 skill：https://github.com/xiaoiver/story-of-civilization-video/tree/main/skills/story-of-civilization-video
 ```
 
+分幕剪辑使用 OpenMontage，声音制作与检查使用 Earshot，地图动画使用 Remotion Maps。安装入口和检查方式见[制作依赖](skills/story-of-civilization-video/SKILL.md#制作依赖)。
+
 安装后，在已有制作工程中可以这样使用。
 
 ```text
