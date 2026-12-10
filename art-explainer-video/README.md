@@ -26,13 +26,9 @@
 
 ## 安装与使用
 
-例如，在 Codex 中安装：
+按[合集安装说明](../README.md#在-codex-中使用)选择 `art-explainer-video`。其他支持 Agent Skills 的工具也可单独安装这个目录。技能入口见 [SKILL.md](SKILL.md)，各风格的制作步骤在相应的 `styles/*/STYLE.md` 中。
 
-```bash
-gh repo clone xiaoiver/art-explainer-video ~/.codex/skills/art-explainer-video
-```
-
-目标目录应不存在；已有安装请在该目录查看更改后更新。其他支持 Agent Skills 的工具可将仓库放入其技能目录。入口是 [SKILL.md](SKILL.md)：它只恢复范围并选定一种风格，制作步骤在对应的 `styles/*/STYLE.md`。
+运行本页中的示例命令前，先从合集根目录执行 `cd art-explainer-video`。
 
 需要本地画面渲染时，复制 [最小 Remotion 环境](assets/remotion-runtime/package.json) 到自己的项目并执行 `npm ci`，再用 [render_remotion.py](scripts/render_remotion.py) 或官方 CLI。运行环境只声明 Remotion CLI、Remotion、React、React DOM 四个直接依赖，并附依赖锁文件；不需要旧框架的仓库或指令。安装、代表帧检查、短样和整片命令见 [独立渲染](shared/remotion-rendering.md)。只做研究、脚本或复用现成片头时无需安装它。
 
