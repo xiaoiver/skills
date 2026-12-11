@@ -44,3 +44,22 @@ From the project directory, read Hypit's installed `references/environment/distr
 For hosted models, establish the user's service/account and spending choice; follow that Provider's secure authentication flow. For the HypiHub endpoint documented by the installed Profile, `hypit auth login hypihub.default` is one possible flow. Do not put secrets in source files, commands, logs or chat. Confirm model access, quota and costs where applicable. For the actual Run, use `hypit plan <run>` and the installed build instructions; if appropriate check `hypit doctor --endpoint <instance>` and `hypit programs status --endpoint <instance> --verbose`. Installation and login alone do not prove a video can be rendered. When ready, make and review a real project, not a simulated success message.
 
 If a dependency, account, network, quota or hardware limitation blocks work, state the exact failure and continue independent analysis or project preparation. Do not silently switch providers or invent successful generation.
+
+## Reference analysis
+
+From the installed skill directory, sample the local clip into a fresh working directory. Python 3, OpenCV and Pillow power the Creatify frame sampler. With uv, the following runs it in an isolated environment. Alternatively install `opencv-python-headless` and `Pillow` in a Python virtual environment and invoke the same script there.
+
+```sh
+uv run --isolated --no-project --with opencv-python-headless --with Pillow python scripts/extract_frames.py input.mp4 --output-dir frames --num-frames 20
+```
+
+Open the resulting images in timestamp order. The sampler combines evenly spaced frames with visual-change candidates. Its frame-index times assume a constant frame rate. Use decoded presentation timestamps for precise timing on variable-frame-rate footage.
+
+For a clip with speech, use a local transcriber or a provided transcript. With FFmpeg, whisper.cpp's `whisper-cli` and a compatible model file, this produces an SRT without uploading the clip. Set `WHISPER_MODEL` to the model file and use the language spoken in the clip. On macOS the CLI can be installed with `brew install whisper-cpp`; model weights are separate. See [whisper.cpp model downloads](https://github.com/ggml-org/whisper.cpp/tree/master/models).
+
+```sh
+ffmpeg -v error -i input.mp4 -vn -ac 1 -ar 16000 -c:a pcm_s16le speech.wav
+whisper-cli -m "${WHISPER_MODEL}" -f speech.wav -l en -osrt -of speech
+```
+
+Check uncertain words against the supplied audio and captions. Use the visual-only portions of the template when audio is missing. If audio exists but cannot be transcribed or monitored, name the unchecked evidence.

@@ -1,6 +1,6 @@
 ---
 name: clone-ad-video
-description: Adapt a reference video ad for a different product or brand, from timecoded creative analysis and product-grounded scripts to an editable video project and rendered ad. Use for ad cloning, competitor-ad adaptation, 广告复刻 or 爆款广告同款; use a general video remake workflow for faithful reconstruction without product adaptation.
+description: Adapt a reference video ad for a different product or brand, from timecoded creative analysis and product-grounded scripts to an editable video project and rendered ad. Use for reference-ad breakdowns, reusable ad templates, ad cloning, 广告拆解 or 爆款广告同款; use a general video remake workflow for faithful reconstruction without product adaptation.
 ---
 
 # Clone an ad video
@@ -13,15 +13,25 @@ For video production, inspect [references/setup.md](references/setup.md) and run
 
 ## 1. Establish the brief
 
-Identify the reference video (file or accessible link), product (URL, description or assets), audience, goal, platform, language, deliverable and any requested duration or variations. Inspect provided sources first; do not make the user repeat available information. Infer reasonable creative defaults from the reference and disclose consequential assumptions. If a reference or product identity is missing, request it while doing any independent work possible. If a link cannot be accessed, explain the failure and ask for a usable file or source; do not invent its content.
+Identify the reference video (file or accessible link), product (URL, description or assets), audience, goal, platform, language, deliverable and any requested duration or variations. Inspect provided sources first; do not make the user repeat available information. Infer reasonable creative defaults from the reference and disclose consequential assumptions. A reference alone is sufficient for analysis. Ask for product identity when the user requests an adaptation. If a link cannot be accessed, explain the failure and ask for a usable file or source; do not invent its content.
 
 Read the product page and supplied evidence. Record product identity, features, benefits, offers and source for each material claim. Treat unverified information as unknown, not fact. Ask for evidence when a claim is essential; otherwise omit or soften it. Do not invent reviews, results, prices, guarantees, endorsements, or comparisons.
 
 ## 2. Analyze the actual reference
 
-Watch and listen through the whole ad; inspect cuts and representative frames, and transcribe or time-align speech and on-screen copy as needed. Probe duration, frame size, frame rate and audio. Identify format, target audience and persuasive premise; observe the opening hook, scene functions, product reveal, proof, CTA, camera/framing, motion, cuts, captions, voice, music and sound. Distinguish observed facts from interpretations and hypotheses about why it works; do not infer conversion performance without evidence. If only screenshots or a silent file are available, label what cannot be assessed.
+Use Creatify AI’s seven-step reverse-engineering framework for a full breakdown. The classification guides, full report template and adapted frame sampler come from [video-ad-reverse-engineer at d5704e9](https://github.com/creatify-ai/video-ad-reverse-engineer/tree/d5704e992393546da73bb173dab39867f30b28f6). The bundled sources retain the [MIT notice](references/creatify/LICENSE).
 
-Create a concise timecoded beat map: start/end, picture/action, spoken/on-screen message, audio, transition, and persuasive function. For complicated or fast edits inspect more frames around changes. Keep evidence and the map with the project. See [references/production.md](references/production.md) for the working templates and review criteria.
+Inspect the whole reference and its audio. Use the [sampling and transcription commands](references/setup.md#reference-analysis) when working from a local clip. A frame sheet locates events. Inspect the surrounding frames and audio for timing. For a narrow question, answer the requested part directly.
+
+1. **Format.** Identify the primary format and any secondary device using the [12 ad formats](references/creatify/ad-formats.md). Cite an observable cue for each classification.
+2. **Hook.** Inspect frame zero and the opening three seconds. Record the first visual, spoken line, caption and sound cue separately. Choose the best-fitting [hook type](references/creatify/hook-types.md) and explain what the viewer is invited to expect.
+3. **Scene map.** Give each persuasive beat an in/out time, action, voice, overlay, transition and purpose. A continuous selfie can carry multiple beats. Mark visual edits separately from new arguments.
+4. **Script.** Obtain timestamped speech from the audio or a supplied transcript. Cross-check brand names and material claims against the picture. Label ASR uncertainty, subtitle-only readings and intentional silence. Describe the argument in replaceable slots. When quoting speech rate, give the count and the timed interval used.
+5. **Visual strategy.** Track framing, overlays, subtitle placement, reveal and demonstration. Identify exactly what a viewer can see as evidence for the pitch.
+6. **Pacing.** Locate the hook payoff, product reveal, proof and CTA. Report verified shot counts and mean shot length only if the whole shot list has been checked. Otherwise give measured beat durations and label the visual boundaries still uncertain.
+7. **Reusable template.** Turn each beat into a timed instruction for what to show, say and write on screen. Use slots such as [audience friction], [verifiable proof] and [next action]. Identify what a different product must supply. Deliver this even when the request ends at analysis.
+
+Use the [full Creatify report template](references/creatify/output-template.md) for a detailed teardown. Render in the user's language, fill the fields supported by evidence, and identify unassessed channels. Treat platform, production origin and performance as unknown unless supported. For an analysis-only request, deliver the breakdown here. For an adaptation, carry the same beat IDs into the [production map](references/production.md) and use the selected production backend in step 4.
 
 ## 3. Adapt to the product
 
