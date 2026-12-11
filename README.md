@@ -1,4 +1,4 @@
-# Xiaoiver 的创作 Skills
+# Yuqi 的创作 Skills
 
 这些 skill 面向不同的视频创作任务。每个 skill 都可以单独安装，按你手上的素材选一个即可。
 
