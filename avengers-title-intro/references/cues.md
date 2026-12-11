@@ -5,6 +5,7 @@
 | to-me-my-x-men-original-1080.mp4 | 1920×1080，533 帧，23.976 fps，画面 22.231 秒，有音轨 | 本地观察动作、摄影机和前后景 |
 | coUfxkdoyjXbT0gqyKrag_vD3nI1vq.mp4 | 1920×1080，533 帧，24 fps，22.208 秒，无音轨 | 集结段生成任务的深度参考 |
 | Avengers-Doomsday-title-assembly.mp4 | 1920×1080，133 帧，23.976 fps，画面 5.547 秒，容器 5.588 秒，有音轨 | 片尾生成任务的静音运动参考 |
+| Avengers-Doomsday-title-assembly.m4a | AAC 双声道，44.1 kHz，5.507 秒，从同名 MP4 直接抽取 | 后配绿色拼字镜头，从片尾入点播放至片名定格 |
 | To-me-my-X-Men-music-no-slogan.wav | 双声道，44.1 kHz，24-bit PCM，22.198 秒 | 开场口号单独制作，WAV 仅后配 |
 
 ## 集结段

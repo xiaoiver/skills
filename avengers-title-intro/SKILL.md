@@ -31,7 +31,7 @@ description: 用视频生成模型制作复仇者联盟式集结片头。适用�
 
 ## 后期与交付
 
-拼接已验收的两段。先留一份无 BGM 母版，含台词及选用的音效。如需后配，则用内置 WAV 从动作段零点对齐，生成单独的配乐版；用户明确要自行后配时只交无 BGM 版。默认片尾允许配乐自然收尽，保留模型生成的完整文字停留时间。
+拼接已验收的两段。先留一份无 BGM 母版，含台词及选用的音效。如需后配，则用内置 WAV 从动作段零点对齐，生成单独的配乐版；用户明确要自行后配时只交无 BGM 版。
 
 本地可运行下例（Python 3、ffmpeg、ffprobe）。脚本使用动作段声音、片尾画面；如需保留模型生成的片尾音效，可先拼出整条干净声音轨，用 `--audio clean-stem.wav` 指定。不加 `--bgm` 只导出无 BGM 版。检查转场、口号可懂度、片尾末帧及两版时长后交付。
 
@@ -39,3 +39,5 @@ description: 用视频生成模型制作复仇者联盟式集结片头。适用�
 python3 "$SKILL/scripts/finish.py" "$JOB/action-generated.mp4" "$JOB/title-generated.mp4" "$JOB/export" \
   --bgm "$SKILL/assets/To-me-my-X-Men-music-no-slogan.wav"
 ```
+
+制作完整配乐版时，在上述脚本导出的配乐版上混入 `assets/Avengers-Doomsday-title-assembly.m4a`。将音轨起点对齐第一个绿色拼字画面（按内置深度片全长剪辑时约为 22.21 秒），让收音落在片名定格处。若改过集结段长度，以实际剪接点为准。这条音轨已从片尾参考视频直接提取，可直接用于剪辑。
