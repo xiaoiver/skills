@@ -28,6 +28,8 @@
 
 《亚述》以尼姆鲁德遗址、拉吉浮雕和杰尔万水渠三处的 minimap 做跨幕对照。独立全屏地理图仍按其叙事任务设计。
 
+把带实景和字幕的定版帧缩到手机预览宽度，看观众能否同时找到目标点、读出地名，并凭一条河流或海岸判断方位。只看得到亮点时，放大角图整体或收紧地理范围，给地名留出独立位置。《波斯》的摩亨佐达罗先在城景角图中定位，再切到全图交代印度河与恒河的关系。
+
 ## 制作全球推进镜头
 
 使用 `remotion-maps` 的 MapLibre 方案。定版用 MapLibre GL JS 的球形投影，底图为本地 Natural Earth II 地形晕渲及海岸、水系矢量数据，渲染可离线使用这些素材，无需地图服务 key。[MapLibre 球形投影示例](https://maplibre.org/maplibre-gl-js/docs/examples/display-a-globe-with-a-vector-map/) · [Natural Earth II](https://www.naturalearthdata.com/downloads/50m-raster-data/50m-natural-earth-2/)
