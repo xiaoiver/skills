@@ -2,6 +2,12 @@
 
 收录《苏美尔》分幕制作与系列封面的定版做法。每集沿用同一段 7 秒金环片头，环下「文明的故事」用阿里妈妈刀隶体，第二行的集数和当集标题用霞鹜文楷。封面片名与各幕主标题沿用刀隶体，文物与历史事件题名沿用文楷。可以用 OpenMontage 续作或修改分幕成片，单独调整地图、题卡和旁白，也可以为每集制作横竖两版封面。
 
+## 成品观看
+
+- [第 02 集《历史的第一声，响在苏美尔》｜小红书](https://www.xiaohongshu.com/discovery/item/6b19081c000000002901182d?source=webshare&xhsshare=pc_web&xsec_token=YBNm_5BiAbrCiW4fmv4-ZZx9VXz97UndU0CGOuVsJUsr0=&xsec_source=pc_share)
+
+## 安装与使用
+
 在 Codex 中发送以下请求即可安装。
 
 ```text
