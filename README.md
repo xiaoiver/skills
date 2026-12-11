@@ -10,6 +10,7 @@
 | 一幅或几幅画，想带观众看构图、笔法和局部细节 | [画作赏析](art-explainer-video/README.md) · `art-explainer-video` | [《溪山行旅图》：在山水间找行旅的人](art-explainer-video/cases/contemplative/xishan-case.md) · [《美国哥特式》人物小剧场](art-explainer-video/cases/theatre/american-gothic-case.md) |
 | 一集历史选题、口播稿或已有分镜，想分幕制作或续剪 | [《文明的故事》系列制作](story-of-civilization-video/README.md) · `story-of-civilization-video` | [逐镜头分镜与素材执行表](story-of-civilization-video/references/neon-storyboard.md) · [7 秒金环片头](story-of-civilization-video/assets/intro/gold-ring-master.mp4) |
 | 一条参考广告和自己的产品，想改编成可编辑的视频广告 | [广告视频复刻](clone-ad-video/SKILL.md) · `clone-ad-video` | [依赖与环境准备](clone-ad-video/references/setup.md) |
+| 自选角色、开场台词和片尾文案，想做英雄集结片头 | [英雄集结与绿色片名](avengers-title-intro/SKILL.md) · `avengers-title-intro` | [动作时间表](avengers-title-intro/references/cues.md) · [YouMind / HappyWan](avengers-title-intro/references/youmind.md) |
 
 ## 在 Codex 中使用
 

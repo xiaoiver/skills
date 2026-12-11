@@ -1,0 +1,4 @@
+interface:
+  display_name: "英雄集结 · 绿色片头"
+  short_description: "用视频模型生成自选角色集结与绿色拼字片尾，自定义口号并后配音乐"
+  default_prompt: "用 $avengers-title-intro 制作英雄集结片头：雨夜星港里，领队说「全员，归队！」，结尾用绿色金属字拼出「星港守夜人」。"
