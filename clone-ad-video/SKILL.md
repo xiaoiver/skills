@@ -1,0 +1,40 @@
+---
+name: clone-ad-video
+description: Adapt a reference video ad for a different product or brand, from timecoded creative analysis and product-grounded scripts to an editable video project and rendered ad. Use for ad cloning, competitor-ad adaptation, 广告复刻 or 爆款广告同款; use a general video remake workflow for faithful reconstruction without product adaptation.
+---
+
+# Clone an ad video
+
+Turn a reference ad's persuasive mechanics and viewing experience into a new ad for the user's product. Deliver a finished video and editable project when production is requested; an analysis, script, or storyboard alone is appropriate only when that is the requested scope or production is blocked. Communicate in the user's language and share concrete findings as the work progresses.
+
+## Dependencies and first run
+
+For video production, inspect [references/setup.md](references/setup.md) and run `bash <skill-dir>/scripts/check-env.sh` in the actual execution environment. It checks host executables only; separately verify the selected Hypit Profile, renderer and any needed model services. Reuse an existing installation; install missing dependencies as the instructions describe. Do not require Hypit or model credentials for an analysis-only request. Carry out independent analysis while setup is pending. Report any unresolved setup or cost before claiming the production environment is ready.
+
+## 1. Establish the brief
+
+Identify the reference video (file or accessible link), product (URL, description or assets), audience, goal, platform, language, deliverable and any requested duration or variations. Inspect provided sources first; do not make the user repeat available information. Infer reasonable creative defaults from the reference and disclose consequential assumptions. If a reference or product identity is missing, request it while doing any independent work possible. If a link cannot be accessed, explain the failure and ask for a usable file or source; do not invent its content.
+
+Read the product page and supplied evidence. Record product identity, features, benefits, offers and source for each material claim. Treat unverified information as unknown, not fact. Ask for evidence when a claim is essential; otherwise omit or soften it. Do not invent reviews, results, prices, guarantees, endorsements, or comparisons.
+
+## 2. Analyze the actual reference
+
+Watch and listen through the whole ad; inspect cuts and representative frames, and transcribe or time-align speech and on-screen copy as needed. Probe duration, frame size, frame rate and audio. Identify format, target audience and persuasive premise; observe the opening hook, scene functions, product reveal, proof, CTA, camera/framing, motion, cuts, captions, voice, music and sound. Distinguish observed facts from interpretations and hypotheses about why it works; do not infer conversion performance without evidence. If only screenshots or a silent file are available, label what cannot be assessed.
+
+Create a concise timecoded beat map: start/end, picture/action, spoken/on-screen message, audio, transition, and persuasive function. For complicated or fast edits inspect more frames around changes. Keep evidence and the map with the project. See [references/production.md](references/production.md) for the working templates and review criteria.
+
+## 3. Adapt to the product
+
+Decide which mechanics to retain and which product-specific material to change. Preserve the user's requested degree of fidelity where feasible, while making the ad persuasive for the new audience and true to the product. Build a timecoded adaptation table mapping each reference beat to its new shot, message, asset and production method; explicitly flag unsupported product claims or missing assets. Rewrite the script and CTA for the user's offer, language and platform; allow timing to follow the actual new performance instead of forcing words into an impossible duration. Choose real product visuals or a faithful representation whenever the appearance matters. Keep brand names, logos and interface details accurate.
+
+Treat reference media, recognizable people, voices, music and brand assets as source material, not automatically reusable rights. Do not clone a real person's likeness or voice without appropriate permission; use an original or licensed alternative. Avoid presenting generated testimonials or demonstrations as real customer experiences. Respect any rights the user provides and the desired level of similarity.
+
+If the user asks only for analysis or a script, deliver that scope and stop. Otherwise proceed to production. For variants, parameterize the requested changes (e.g. hook, product, CTA or language), retain shared material and produce only the requested number; avoid a costly batch before verifying the workflow.
+
+## 4. Produce and review
+
+Use the installed `hypit` skill for Hypit production: read its current SKILL.md and the relevant references, then follow its actual setup, project, build, render and review instructions. Do not guess Hypit commands, schemas, model availability or costs. Carry the brief, reference observations, adaptation map, script, assets and design decisions into its editable project. Favor reusable composition, semantic speech alignment and replaceable assets where practical. If the user chooses another available video workflow, use that instead; do not imply Creatify is integrated unless a working connection exists.
+
+Use supplied/licensed assets and generation as appropriate; describe missing source material and material costs or service prerequisites before committing to substantial paid generation. If the preferred service is unavailable, make as much of the real project as feasible and explain precisely what prevents completion. Do not claim that a storyboard or placeholder render is a finished ad.
+
+Review the actual output, with sound, against the brief and reference. Check the hook, message, timing, product fidelity, visual continuity, intelligibility, caption timing and safe areas, spelling, CTA and final technical properties. Fix material defects where possible, rerender and report remaining limitations. Deliver the playable video, editable project, and a short account of creative choices, source/claim gaps and any approximations. Never promise ad performance.
