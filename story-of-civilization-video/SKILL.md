@@ -1,6 +1,6 @@
 ---
 name: story-of-civilization-video
-description: 制作、续作或修改《文明的故事》系列中文历史纪录短片。用于 Neon 写作逐镜头动态分镜与素材执行表，以及在 OpenMontage 中沿用已定旁白音色、HappyWan 情景重现、分幕配乐与混音、字体与地图规范，制作分幕成片、套用固定金环片头或比较局部改版，也用于制作每集的 4:3 横版和 3:4 竖版封面。
+description: 制作、续作或修改《文明的故事》系列中文历史纪录短片。由 Neon 撰写及修订旁白、编写逐镜头动态分镜与素材执行表，以及在 OpenMontage 中沿用已定旁白音色、HappyWan 情景重现、分幕配乐与混音、字体与地图规范，制作分幕成片、套用固定金环片头或比较局部改版，也用于制作每集的 4:3 横版和 3:4 竖版封面。
 metadata:
   dependencies: "openmontage, earshot, remotion-maps"
 ---
@@ -37,6 +37,12 @@ python3 "$SKILL_DIR/scripts/render_intro.py" "第五集 · 亚述" 片头.mp4
 | Earshot | 制作脚步、水流等环境音效，测量旁白电平，比较混音版本。 | 安装上游 `skills/earshot` 及同仓库的 CLI。声音分析使用 `listen` 扩展。用 `earshot doctor` 检查依赖，用 `earshot measure "旁白.wav"` 试测素材。[Earshot 安装说明](https://github.com/Leonxlnx/earshot#install) |
 | Remotion Maps | 制作地球推进、区域定位与历史版图动效。全球推进沿用 MapLibre 方案。 | 用 `npx skills add remotion-dev/skills --skill remotion-maps` 安装地图技能。确认其中的 `techniques/maplibre/TECHNIQUE.md` 可读，再按[本系列地图规范](references/maps.md)试渲染定位镜头。[Remotion Maps](https://github.com/remotion-dev/skills/tree/main/skills/remotion-maps) |
 
+## 旁白一律由 Neon 执笔
+
+新集口播、开场重写、审片删改和单句补录，只要要写或改朗读文字，就交给 **Gemini 4 Neon**。把对应原稿、前后接词、已核实的史料、镜头落点、目标时长和用户反馈交给 Neon。核对返回稿的史实和读时，需要改字就把具体问题退给 Neon 修订。用户指定沿用的定稿可直接配音。
+
+在本集工程留存采用的 Neon 原文与可核验的会话或文档来源。在 YouMind 对话的模型选择器选 Neon。若通过 CLI 发起写作，检查 `listMessages` 返回的助手消息 `model` 字段，任务配置可能与实际执行模型不同。拿到 Neon 正文后，再交给 Seed Audio 1.5 朗读。若暂时无法取得 Neon 稿，保留已有定稿，向用户说明写作环节的阻碍。
+
 ## 用 Neon 写「逐镜头动态分镜与素材执行表」
 
 有口播稿、还没有分镜时，先按 [Neon 写作模板](references/neon-storyboard.md) 把口播拆成带全片时码的逐镜头执行表。已提供 Neon 分镜时，沿用镜号和口播对应关系，按定版的模型、字体、实物核查结果更新执行列。只要求写表时交付文稿；继续制作某一幕时，把该幕各行交给配音、取材、生成和剪辑，并把实际使用的素材与时码记回工程。
@@ -65,7 +71,7 @@ python3 "$SKILL_DIR/scripts/render_intro.py" "第五集 · 亚述" 片头.mp4
 
 关键史家首次被旁白点名时，可切到有出处的肖像、扉页或书影，同时给出姓名和与这句旁白有关的著作。先查前几幕定稿字幕确认首次出现的位置。后世图像在画内标明性质，例如希罗多德用罗马时期摹本，色诺芬用后世英译本的扉页刻像。
 
-用馆藏记录核对名称、年代、材质、出处与藏品编号。遗址实景、发掘档案、卫星照片各按自身来源标注。释义与原文、转引与原始出处分别排版。如口播和实物不符，校订口播并在项目的出处说明中留下依据。
+用馆藏记录核对名称、年代、材质、出处与藏品编号。遗址实景、发掘档案、卫星照片各按自身来源标注。释义与原文、转引与原始出处分别排版。如口播和实物不符，把核对依据交给 Neon 校订口播，并在项目的出处说明中留存。
 
 旁白请观众读门楣、碑刻时，先交代题刻在建筑或器物上的位置，再让原物与可读文字同框。按实物核对题刻版本，把转写与中文释义放在笔画以外的暗部，停到按正常速度能读完。意译或节录在画内注明。《波斯》第三幕保留法利邮政大楼门楣，并列石刻采用的英文措辞和中文意译。
 
