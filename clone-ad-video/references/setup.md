@@ -2,11 +2,13 @@
 
 ## Default production with YouMind
 
-Run `bash <skill-dir>/scripts/check-env.sh` on the host that will assemble the ad. It checks for FFmpeg and FFprobe on PATH. YouMind media availability is checked in the active workspace.
+Run `bash <skill-dir>/scripts/check-env.sh` on the host that will assemble the ad. It checks for FFmpeg, FFprobe and FFmpeg’s libass-backed ASS filter. YouMind media availability is checked in the active workspace.
 
 | Component | When needed | Setup |
 | --- | --- | --- |
 | FFmpeg and FFprobe | Local edit, render and media inspection | Install the FFmpeg package (macOS: `brew install ffmpeg`, Windows: `winget install --id Gyan.FFmpeg.Shared -e`, Linux: use the distribution package). Verify `ffmpeg -version` and `ffprobe -version`. |
+| Python 3 and FFmpeg with libass and libx264 | Styled caption export | The caption helper uses the Python standard library. Check for the `ass` filter with `ffmpeg -filters` and the `libx264` encoder with `ffmpeg -encoders`. Install an FFmpeg build with both enabled if missing. See [caption finishing](captions.md). |
+| HyperFrames CLI with its local rendering browser | Animated caption overlays | Follow the installed HyperFrames skill or its [local rendering guide](https://github.com/heygen-com/hyperframes/blob/main/docs/guides/rendering.mdx). The plain ASS workflow uses FFmpeg directly. |
 | YouMind media tools | Generation of new images, video or audio | In YouMind, use the native tools exposed to the current session. Check only the media types the planned shots need. |
 | YouMind CLI | When accessing YouMind through its OpenAPI from an external host | Follow the installed `youmind` skill for setup and authentication. Discover operations with `youmind search` and inspect inputs with `youmind info <apiName>`. Native tools do not require this CLI. |
 | Python, OpenCV and Pillow | Local reference frame sampler | See [Reference analysis](#reference-analysis) for an isolated install. |

@@ -17,6 +17,14 @@ esac
 
 check_command FFmpeg ffmpeg
 check_command FFprobe ffprobe
+check_command Python3 python3
+if command -v ffmpeg >/dev/null 2>&1; then
+  if ffmpeg -hide_banner -filters 2>/dev/null | awk '$2 == "ass" { found=1 } END { exit !found }'; then
+    printf '%s\n' 'OK       ASS filter (libass caption rendering)'
+  else
+    printf '%s\n' 'MISSING  ASS filter: install FFmpeg with libass for burned captions.'
+  fi
+fi
 
 if [[ $# -eq 0 ]]; then
   printf '%s\n' 'YouMind: check the image, video or audio tools needed for this edit in the active workspace.'
