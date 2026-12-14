@@ -9,7 +9,7 @@ Turn a reference ad's persuasive mechanics and viewing experience into a new ad 
 
 ## Dependencies and first run
 
-For production, use YouMind generation and local FFmpeg assembly by default. Go straight to this workflow without asking the user to choose a backend. Run `bash <skill-dir>/scripts/check-env.sh` and follow [setup](references/setup.md) for the YouMind tools available in the current environment. Skip Hypit profiles, HypiHub credentials and login on this path. Honor an explicitly requested alternative. Analysis-only requests go straight to reference analysis.
+For production, use YouMind for media generation, HyperFrames for caption and motion design, and FFmpeg for the final composite by default. Go straight to this workflow without asking the user to choose a backend. Run `bash <skill-dir>/scripts/check-env.sh` and follow [setup](references/setup.md) for the YouMind tools available in the current environment. Skip Hypit profiles, HypiHub credentials and login on this path. Honor an explicitly requested alternative. Analysis-only requests go straight to reference analysis.
 
 ## 1. Establish the brief
 
@@ -45,7 +45,7 @@ If the user asks only for analysis or a script, deliver that scope and stop. Oth
 
 Use the available YouMind media tools to generate the images, video or audio required by the beat map. Retrieve the resulting media and assemble it with local FFmpeg. Keep the source assets, captions, audio tracks and rerunnable edit script with the rendered ad so the project remains editable. If a required YouMind capability is unavailable, continue independent work and identify the specific blocker. Use the installed `hypit` skill and its setup instructions only when the user explicitly requests Hypit.
 
-For narrated ads, follow [caption finishing](references/captions.md). Align captions to the final new voice, match the reference styling across layouts, and burn them into the delivered video with FFmpeg by default. Use ASS/libass for ordinary captions. For kinetic typography, coordinated graphic motion or layered caption effects, author the overlay in HyperFrames and composite it once over the clean master. Include the editable styled ASS and timed SRT. Honor an explicit caption-free or sidecar-only request.
+Use [HyperFrames overlay authoring](references/captions.md) for all captions and motion graphics, including static captions, callouts and overlays in ads without narration. Match the reference: keep static text still unless the brief calls for animation. Align spoken captions to the final voice, render the transparent overlay, then use FFmpeg to composite it once over the clean picture with the final mix. Deliver the editable HyperFrames project and assets, plus the timed SRT and base-style ASS for captioned ads. Honor an explicit caption-free or sidecar-only request.
 
 Use supplied/licensed assets and generation as appropriate; describe missing source material and material costs or service prerequisites before committing to substantial paid generation. If the preferred service is unavailable, make as much of the real project as feasible and explain precisely what prevents completion. Do not claim that a storyboard or placeholder render is a finished ad.
 

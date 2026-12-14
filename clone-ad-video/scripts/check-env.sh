@@ -18,15 +18,15 @@ esac
 check_command FFmpeg ffmpeg
 check_command FFprobe ffprobe
 check_command Python3 python3
-if command -v ffmpeg >/dev/null 2>&1; then
-  if ffmpeg -hide_banner -filters 2>/dev/null | awk '$2 == "ass" { found=1 } END { exit !found }'; then
-    printf '%s\n' 'OK       ASS filter (libass caption rendering)'
-  else
-    printf '%s\n' 'MISSING  ASS filter: install FFmpeg with libass for burned captions.'
-  fi
-fi
-
 if [[ $# -eq 0 ]]; then
+  check_command Node node
+  if command -v hyperframes >/dev/null 2>&1 && hyperframes --version; then
+    printf '%s\n' 'OK       HyperFrames CLI on PATH'
+  elif command -v npx >/dev/null 2>&1 && npx --offline --yes hyperframes --version 2>/dev/null; then
+    printf '%s\n' 'OK       HyperFrames CLI available via npx'
+  else
+    printf '%s\n' 'MISSING  HyperFrames: run npx hyperframes --version in the project; see references/setup.md.'
+  fi
   printf '%s\n' 'YouMind: check the image, video or audio tools needed for this edit in the active workspace.'
   exit 0
 fi
