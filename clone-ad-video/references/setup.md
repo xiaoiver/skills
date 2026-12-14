@@ -1,49 +1,22 @@
 # Dependencies and setup
 
-Use the host that will execute and render the project. The `clone-ad-video` skill provides direction, not a renderer. Its preferred production backend is Hypit. Analysis or storyboard-only work does not require the Hypit CLI, a rendering browser, or a model account.
+## Default production with YouMind
 
-## What is needed
+Run `bash <skill-dir>/scripts/check-env.sh` on the host that will assemble the ad. It checks for FFmpeg and FFprobe on PATH. YouMind media availability is checked in the active workspace.
 
-| Component | When needed | How to check |
+| Component | When needed | Setup |
 | --- | --- | --- |
-| Hypit skill | Hypit production workflow and up-to-date operational instructions | Find its `SKILL.md` in the agent's installed skills; read it. It is distinct from the executable. |
-| Node.js and npm | Installing and running the Hypit executable | `node --version`, `npm --version`; check the selected release's npm `engines`. On 2026-12-11, `@hypit/hypit` 0.3.8 declares Node >=22.15.0; future releases can differ. |
-| `@hypit/hypit` CLI | Hypit production | `hypit version`; also check project-local `npm exec --no -- hypit version` if global command is missing. |
-| FFmpeg and FFprobe | Reference inspection and local media/render processing | `ffmpeg -version`, `ffprobe -version`; both must be reachable by the process running the work. |
-| Rendering browser | Only for a selected local HTML renderer | Prepare the selected renderer Endpoint; a system browser alone does not prove it is ready. |
-| `uv` and model resources | Only for selected managed local Python tools such as WhisperX | `uv --version`; follow the selected Provider's setup and model download instructions. |
-| Model service and credentials | Only when the chosen generation, speech or alignment capability needs one | Inspect selected Profile and `hypit auth status <endpoint>`; use `hypit doctor --endpoint <endpoint>` to diagnose actual access. Presence of a credential alone does not prove quota or model access. |
+| FFmpeg and FFprobe | Local edit, render and media inspection | Install the FFmpeg package (macOS: `brew install ffmpeg`, Windows: `winget install --id Gyan.FFmpeg.Shared -e`, Linux: use the distribution package). Verify `ffmpeg -version` and `ffprobe -version`. |
+| YouMind media tools | Generation of new images, video or audio | In YouMind, use the native tools exposed to the current session. Check only the media types the planned shots need. |
+| YouMind CLI | When accessing YouMind through its OpenAPI from an external host | Follow the installed `youmind` skill for setup and authentication. Discover operations with `youmind search` and inspect inputs with `youmind info <apiName>`. Native tools do not require this CLI. |
+| Python, OpenCV and Pillow | Local reference frame sampler | See [Reference analysis](#reference-analysis) for an isolated install. |
+| whisper.cpp and compatible model weights | Local speech transcription when using Whisper | See [Reference analysis](#reference-analysis). A supplied timecoded transcript also works. |
 
-No Creatify account or API is required for this skill's Hypit path. Creatify is a creative reference, not an implied integration.
+For each generated asset, retrieve the returned media and check its type and duration before placing it in the edit. If using a YouMind chat from an external host, use the intended workspace context and verify that the reply actually returns a usable asset. CLI or chat access alone does not establish video or audio generation capability. If access or quota blocks a needed shot, identify that shot and continue the rest of the edit with available assets.
 
-## Check and install
+## Explicitly requested Hypit production
 
-Run `bash <skill-dir>/scripts/check-env.sh`. Interpret `MISSING` in the context of the requested work; `OPTIONAL` tools may be unnecessary. This script neither installs software nor checks network, Profile, selected browser or credentials. If Hypit is absent, check existing local/global package records before installing another copy:
-
-```sh
-npm ls @hypit/hypit --depth=0
-npm ls --global @hypit/hypit --depth=0
-```
-
-Install the Hypit skill if it is missing using its current documented installer, for example `npx skills add hypit-ai/hypit -g`; read its instructions after installation. The executable is a separate install. For a shared machine installation:
-
-```sh
-npm install --global @hypit/hypit
-hypit version
-hypit --help
-```
-
-Alternatively, within an existing project using npm, install it as a project dependency with `npm install --save-dev @hypit/hypit` and use `npm exec --no -- hypit ...` instead of global `hypit ...`. Honor an existing project lockfile and selected versions. Verify the release's Node requirement before changing Node. If `hypit` remains missing, inspect `npm prefix --global` and the shell PATH; do not install it repeatedly.
-
-On macOS, missing FFmpeg and uv can be installed with `brew install ffmpeg` and, only if needed, `brew install uv`. On Windows, Hypit's local-tools guide documents `winget install --id Gyan.FFmpeg.Shared -e` and `winget install --id astral-sh.uv -e`. On Linux use the distribution's package manager or the tools' official installation instructions. Verify `ffmpeg`, `ffprobe`, and, when required, `uv` in the execution shell. Preserve the user's existing tools and environment. Downloading binaries, browsers or model weights can take significant time and disk space.
-
-## Prepare the actual project
-
-From the project directory, read Hypit's installed `references/environment/distribution.md`, `profile.md`, `local-tools.md` and `model-and-provider.md` as relevant. Run `hypit paths` to inspect the selected paths. If this is a new project with no Profile, `hypit runtime init` creates a starter and `hypit paths` shows the selection; do not overwrite an existing Profile. Choose the Provider and account appropriate to the job, then prepare only the selected capabilities. Example: `hypit programs prepare --runtime <profile> --endpoint <render-instance>` prepares the selected renderer; substitute actual values from the project Profile. For a selected local helper use `hypit programs up --endpoint <instance>` where the Provider requires it. Consult its installed README for current options and requirements.
-
-For hosted models, establish the user's service/account and spending choice; follow that Provider's secure authentication flow. For the HypiHub endpoint documented by the installed Profile, `hypit auth login hypihub.default` is one possible flow. Do not put secrets in source files, commands, logs or chat. Confirm model access, quota and costs where applicable. For the actual Run, use `hypit plan <run>` and the installed build instructions; if appropriate check `hypit doctor --endpoint <instance>` and `hypit programs status --endpoint <instance> --verbose`. Installation and login alone do not prove a video can be rendered. When ready, make and review a real project, not a simulated success message.
-
-If a dependency, account, network, quota or hardware limitation blocks work, state the exact failure and continue independent analysis or project preparation. Do not silently switch providers or invent successful generation.
+Only for a request to use Hypit, run `bash <skill-dir>/scripts/check-env.sh --hypit` and read the installed `hypit` skill. If needed, install the skill with `npx skills add hypit-ai/hypit -g` and the separate CLI with `npm install --global @hypit/hypit`. Check the release's Node requirement and reuse an existing global or project-local installation. Verify with `hypit version` or `npm exec --no -- hypit version` in the project. Follow the selected project's Profile for renderer preparation, provider-specific access, build and review.
 
 ## Reference analysis
 

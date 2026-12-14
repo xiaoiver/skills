@@ -9,7 +9,7 @@ Turn a reference ad's persuasive mechanics and viewing experience into a new ad 
 
 ## Dependencies and first run
 
-For video production, inspect [references/setup.md](references/setup.md) and run `bash <skill-dir>/scripts/check-env.sh` in the actual execution environment. It checks host executables only; separately verify the selected Hypit Profile, renderer and any needed model services. Reuse an existing installation; install missing dependencies as the instructions describe. Do not require Hypit or model credentials for an analysis-only request. Carry out independent analysis while setup is pending. Report any unresolved setup or cost before claiming the production environment is ready.
+For production, use YouMind generation and local FFmpeg assembly by default. Go straight to this workflow without asking the user to choose a backend. Run `bash <skill-dir>/scripts/check-env.sh` and follow [setup](references/setup.md) for the YouMind tools available in the current environment. Skip Hypit profiles, HypiHub credentials and login on this path. Honor an explicitly requested alternative. Analysis-only requests go straight to reference analysis.
 
 ## 1. Establish the brief
 
@@ -43,7 +43,7 @@ If the user asks only for analysis or a script, deliver that scope and stop. Oth
 
 ## 4. Produce and review
 
-Use the installed `hypit` skill for Hypit production: read its current SKILL.md and the relevant references, then follow its actual setup, project, build, render and review instructions. Do not guess Hypit commands, schemas, model availability or costs. Carry the brief, reference observations, adaptation map, script, assets and design decisions into its editable project. Favor reusable composition, semantic speech alignment and replaceable assets where practical. If the user chooses another available video workflow, use that instead; do not imply Creatify is integrated unless a working connection exists.
+Use the available YouMind media tools to generate the images, video or audio required by the beat map. Retrieve the resulting media and assemble it with local FFmpeg. Keep the source assets, captions, audio tracks and rerunnable edit script with the rendered ad so the project remains editable. If a required YouMind capability is unavailable, continue independent work and identify the specific blocker. Use the installed `hypit` skill and its setup instructions only when the user explicitly requests Hypit.
 
 Use supplied/licensed assets and generation as appropriate; describe missing source material and material costs or service prerequisites before committing to substantial paid generation. If the preferred service is unavailable, make as much of the real project as feasible and explain precisely what prevents completion. Do not claim that a storyboard or placeholder render is a finished ad.
 

@@ -10,11 +10,21 @@ check_command() {
   fi
 }
 
-printf '%s\n' 'Host checks (a missing tool matters only when the selected workflow needs it):'
-check_command Node node
-check_command npm npm
+case "$#:${1-}" in
+  0:|1:--hypit) ;;
+  *) printf 'Usage: %s [--hypit]\n' "$0" >&2; exit 2 ;;
+esac
+
 check_command FFmpeg ffmpeg
 check_command FFprobe ffprobe
+
+if [[ $# -eq 0 ]]; then
+  printf '%s\n' 'YouMind: check the image, video or audio tools needed for this edit in the active workspace.'
+  exit 0
+fi
+
+check_command Node node
+check_command npm npm
 check_command Hypit hypit
 check_command uv uv
 
