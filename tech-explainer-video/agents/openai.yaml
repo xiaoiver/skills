@@ -1,0 +1,4 @@
+interface:
+  display_name: "科技产品竖屏解说"
+  short_description: "把发布资料和真实演示剪成中文科技短片，含口语旁白、动效与双比例封面"
+  default_prompt: "用 $tech-explainer-video 把这款产品的发布资料和实机演示做成中文竖屏解说，保留关键原声，配好封面和视频号文案。"
