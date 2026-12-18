@@ -1,0 +1,4 @@
+interface:
+  display_name: "竖屏电影短评"
+  short_description: "从一个动作读懂一部电影，剪成带原声与旁白的竖屏影评，配双比例封面和小红书文案"
+  default_prompt: "用 $vertical-film-essay 从这部电影里找一个第二次看会改变含义的动作，剪成 3:4 影评，配主创片尾、两张封面和小红书发布稿。"
