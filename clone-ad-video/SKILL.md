@@ -1,11 +1,13 @@
 ---
 name: clone-ad-video
-description: Clone a reference ad for a new product, offer or selling point while preserving the original people, voices and setting by default. Use for ad variants, 广告复刻, 换卖点, 广告拆解, 爆款广告同款 and reusable ad templates. Use a general video remake workflow for faithful reconstruction without product adaptation.
+description: Create a new ad story, script and shots from product materials using the reference ad’s cast, voices and setting. Use for ad variants, 广告复刻, 换卖点, 广告拆解, 爆款广告同款 and reusable ad templates. Use a general video remake workflow for faithful reconstruction without product adaptation.
 ---
 
 # Clone an ad video
 
-**Keep the original cast, each speaker's voice and the setting in every variant by default.** Change only the lines and advertising assets needed for the new brief. A request for variants, a new hook or a different selling point leaves these defaults intact. Change a person, voice or location only when the user explicitly requests that change. A new location keeps the same people and voices. Apply each exception only to the named shots or variants.
+**Build a fresh story around the new materials. Keep the reference cast, each speaker's voice and the setting by default.** Write new dialogue and direct new performances for that story. Change a person, voice or location only when explicitly requested, and only for the specified variants.
+
+Use the reference ad to guide identity, sound and visual style. Keep its footage and audio off the final timeline unless the user explicitly requests a recut or specifies a portion to reuse. “Adapt this video for a new selling point” and “keep the same people” both call for new shots. If the user asks to keep the original outro, reuse only that outro. Use the supplied product assets directly where the new story calls for them.
 
 Deliver a finished video and editable project when production is requested. Respect analysis-only, script-only and storyboard-only requests. Communicate in the user's language.
 
@@ -17,7 +19,7 @@ For production, use YouMind for media generation, HyperFrames for caption and mo
 
 Identify the reference video (file or accessible link), product, audience, goal, platform, language, deliverable and any requested variations. Inspect supplied sources first. For a redo, return to the user's original reference unless they designate a new one. Ask only for missing essentials, such as an inaccessible clip or an unidentified product. A reference alone is sufficient for analysis.
 
-Keep each speaker’s original voice, accent and delivery by default without asking the user to reconfirm. Reuse original audio for unchanged lines and match the same speaker’s timbre for revised dialogue. Respect any limits on use of the source material. If a required capability is missing, explain which shot is affected, continue independent work and ask only for what is needed. Never silently substitute a lookalike, a preset voice or a new setting. Do not imply a real endorsement or fabricate testimony.
+Preserve each speaker’s timbre, accent and speaking style without asking the user to reconfirm. Respect any limits on use of the source material. If a required capability is missing, identify the affected shots, continue independent work and ask only for what is needed. Never fall back to a recut, a lookalike, a preset voice or a new setting without the user's agreement. Do not imply a real endorsement or fabricate testimony.
 
 Read the product page and supplied evidence. Record product identity, features, benefits, offers and source for each material claim. Treat unverified information as unknown, not fact. Ask for evidence when a claim is essential; otherwise omit or soften it. Do not invent reviews, results, prices, guarantees, endorsements, or comparisons.
 
@@ -35,17 +37,17 @@ Inspect the whole reference and its audio. Use the [sampling and transcription c
 6. **Pacing.** Locate the hook payoff, product reveal, proof and CTA. Report verified shot counts and mean shot length only if the whole shot list has been checked. Otherwise give measured beat durations and label the visual boundaries still uncertain.
 7. **Reusable template.** Turn each beat into a timed instruction for what to show, say and write on screen. Use slots such as [audience friction], [verifiable proof] and [next action]. Identify what a different product must supply. Deliver this even when the request ends at analysis.
 
-Use the [full Creatify report template](references/creatify/output-template.md) for a detailed teardown. Render in the user's language, fill the fields supported by evidence, and identify unassessed channels. Treat platform, production origin and performance as unknown unless supported. For an analysis-only request, deliver the breakdown here. For an adaptation, carry the same beat IDs into the [production map](references/production.md) and use the selected production backend in step 4.
+Use the [full Creatify report template](references/creatify/output-template.md) for a detailed teardown. Render in the user's language, fill the fields supported by evidence, and identify unassessed channels. Treat platform, production origin and performance as unknown unless supported. For an analysis-only request, deliver the breakdown here. For production, use the breakdown to identify the format, pacing and persuasive techniques worth carrying forward. Give the new story its own timeline.
 
-## 3. Adapt to the product
+## 3. Write the new story and script
 
-Before generation, fill in the [production map](references/production.md) for each speaker and shot. Match each visible person and off-camera voice to the original source timecodes. Preserve wardrobe, backdrop, framing, lighting, performance, ambient sound and shot order wherever the brief allows. Mark exactly what changes in each variant, such as a product line, screen insert, logo, caption or CTA. Keep unaffected dialogue, reactions and footage intact. Fit the new copy to natural delivery and use accurate product visuals and claims.
+Inspect the new assets before writing. Choose a concrete problem the characters can encounter and a visible result the product can demonstrate. Work backward from that result to the opening question, actions, dialogue, reactions and CTA. If swapping the product name would leave the scene equally convincing, rewrite it around something specific the supplied material shows.
 
-For a script-only request, deliver the script and stop. For production, reuse verified common shots across variants and produce only the requested differences.
+Write a premise, complete script and [shot list](references/production.md#new-story-and-shot-list) for each requested version before generating footage. Let the new action and speech determine shots, order and timing. Give open-ended variants distinct situations or demonstrations. Honor a narrower request such as two hooks for the same story. Stop at the requested deliverable for planning-only work.
 
 ## 4. Produce and review
 
-Follow the [shot and voice workflow](references/production.md#shot-and-voice-workflow). Edit in place first. For changed speech, preserve each speaker's timbre across dialogue and voiceover. For visible speech, synchronize the mouth to the final words. When generation is needed, supply the actual visual and voice references to supported tools. A text description alone cannot establish continuity. Validate a changed shot before producing the rest.
+Follow the [shot and voice workflow](references/production.md#shot-and-voice-workflow). Generate new character shots for the script using the actual visual and speaker references. Verify one representative performance against the reference for appearance, setting, timbre and lip sync before extending production. A text description alone cannot establish continuity.
 
 Retrieve the resulting media and assemble it with local FFmpeg. Keep the source assets, captions, audio tracks and rerunnable edit script with the rendered ad so the project remains editable. Use the installed `hypit` skill and its setup instructions only when the user explicitly requests Hypit.
 

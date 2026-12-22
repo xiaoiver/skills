@@ -9,25 +9,31 @@ Use these compact structures as working aids, not rigid forms. Store alongside t
 - Claim ledger: claim | supporting source or supplied evidence | use / omit / needs confirmation. Distinguish what the product page says from independently verified outcomes.
 - Record any stated limits on each source and any explicit changes the user requested, including which variant they apply to.
 
-## Beat map and adaptation
-
-| Reference time | Picture, speaker and sound | Purpose and transition | Keep from source | Changes by variant | Method and evidence |
-|---|---|---|---|---|---|
-| 0:00–… | … | … | Clip, person, voice, setting | Line or asset | Source timecodes, edit, claim source |
-
-Use the actual beats, including overlaps and silence. Note the hook's first visual and first spoken or written words, the product reveal, approximate cut pattern, subtitle location and audio dynamics. Separate what is visible from a proposed explanation of its effect. Document timing uncertainty rather than inventing precise cuts.
+## Cast, voice and setting references
 
 Assign each participant a stable role label. Link it to clear source frames, scene and wardrobe details, and clean speech intervals or a matching voice ID. Include narrators and off-screen questions. Keep different interviewees separate even if they share a role. Trace every new line to its speaker, including lines spanning a cut to a product demo.
 
+## New story and shot list
+
+Start each variant with the product asset and the specific result it can prove. Describe what a character wants, what they try, what changes on screen and how that result motivates the next line or action. Give each shot a time on the new timeline. Keep source timecodes in the reference notes.
+
+| New shot and time | Character action and framing | Speaker and exact line | Product asset and visible result | Picture and audio sources |
+|---|---|---|---|---|
+| … | … | … | … | New take, speaker reference, product insert |
+
+For example, a street interview about subscription costs could become a challenge to fix a typo on a finished slide. The interviewer points out the error. The designer edits the title and hands the phone back. The interviewer checks that the chart stayed in place. Use this premise only if the supplied demo supports it. The interaction gives each new shot a purpose.
+
 ## Shot and voice workflow
 
-1. **Same performance.** Reuse the original picture and synchronized audio. For a changed screen, package or logo, track and replace just that region. Retain hands, occlusions, camera motion and surroundings. If a demo and captions can convey the new selling point, keep the spoken lines that still apply. Never repurpose an old answer as an endorsement of a different product.
-2. **Changed speech.** Keep unmodified lines at their original timing. For new lines, use a recording by that speaker or a supported voice workflow with that speaker's original audio sample or matching voice ID. Isolate one speaker per sample. Match accent, pace, emotion, room tone and level against adjacent original lines. Reuse the same voice through cutaways. Check the actual voice inputs before submitting a job.
-3. **Visible mouth.** Apply lip sync to the original shot using the final dialogue, or use supported reference-based performance editing with both identity and voice control. Never retime unrelated mouth movements to fit new speech. Native generated dialogue alone does not guarantee the reference voice. Where the original structure allows, place new narration over product inserts while keeping original on-camera dialogue intact.
-4. **Changed shots.** Check the active tool's input schema and restrictions. Pass the relevant source clip or aligned person and scene frames to the edit or generation call. Verify they are attached to that call, even if the reference was previously sampled for analysis. Keep cast and location consistent across reverse angles. For an explicit location change, replace just the surroundings and match the ambient sound. Verify a moving shot before extending the change. If a required reference cannot be used, follow the missing-capability rule in the brief.
-5. **Variants.** Render independent takes for different performances. Reuse shared verified footage. If splitting a take, locate each real cut in decoded frames and check speech boundaries in the audio. Prompt timestamps are estimates.
+1. **New performances.** Check the tool's supported inputs. Attach the relevant person and setting references to each generation call. Direct the new actions, eyelines, camera movement and reactions from the shot list. Verify that each take performs the new action. Reject a retimed, cropped or dubbed replay of the original scene.
+2. **New dialogue.** Use a fresh recording by each speaker or generate their lines using an isolated sample or matching voice ID. Check the actual voice inputs before submitting a job. Match timbre, accent and room tone through cutaways while adjusting emotion and pace to the new scene.
+3. **Lip sync.** Generate synchronized performances with identity and voice control, or synchronize the new takes to the final lines. Native dialogue alone cannot guarantee the reference voice. If required controls are unavailable, follow the missing-capability rule in the brief.
+4. **Product proof.** Integrate the new assets where the characters use or reveal them. Check hands, screen content and reactions against the demonstrated action. Never repurpose a reference answer as an endorsement of a different product.
+5. **Variants.** Render independent takes for different performances. Share newly produced material only when it serves the same action in both scripts. If splitting a take, locate each real cut in decoded frames and check speech boundaries in the audio. Prompt timestamps are estimates.
 
 ## Preview and handoff
+
+Trace each clip and audio segment in the final edit to its source. Remove reference excerpts unless the user requested their reuse. Confirm that the new action, dialogue and product demonstration tell the planned story. A lightly edited reference with replacement titles, screens or audio fails this check for a new ad.
 
 Watch each export end-to-end with sound. Compare it side by side with the original and the other variants. Check each speaker's face, hair, clothes, surroundings and voice at the first appearance, every return and each handoff to voiceover. Listen to adjacent original and edited lines from the same speaker. Verify visible consonants and pauses against the final audio at playback speed and frame by frame where needed.
 
