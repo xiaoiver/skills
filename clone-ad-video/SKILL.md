@@ -27,7 +27,7 @@ Read the product page and supplied evidence. Record product identity, features, 
 
 Use Creatify AI’s seven-step reverse-engineering framework for a full breakdown. The classification guides, full report template and adapted frame sampler come from [video-ad-reverse-engineer at d5704e9](https://github.com/creatify-ai/video-ad-reverse-engineer/tree/d5704e992393546da73bb173dab39867f30b28f6). The bundled sources retain the [MIT notice](references/creatify/LICENSE).
 
-Inspect the whole reference and its audio. Use the [sampling and transcription commands](references/setup.md#reference-analysis) when working from a local clip. A frame sheet locates events. Inspect the surrounding frames and audio for timing. For a narrow question, answer the requested part directly.
+Inspect the whole reference and its audio. Use the [sampling and transcription commands](references/setup.md#reference-analysis) when working from a local clip. A frame sheet locates events. Inspect the surrounding frames and audio for timing. For a narrow question, answer the requested part directly. For production or a sound breakdown, read the [sound design guide](references/sound-design.md) and map where music, ambience, effects and silence shape the reference.
 
 1. **Format.** Identify the primary format and any secondary device using the [12 ad formats](references/creatify/ad-formats.md). Cite an observable cue for each classification.
 2. **Hook.** Inspect frame zero and the opening three seconds. Record the first visual, spoken line, caption and sound cue separately. Choose the best-fitting [hook type](references/creatify/hook-types.md) and explain what the viewer is invited to expect.
@@ -43,13 +43,13 @@ Use the [full Creatify report template](references/creatify/output-template.md) 
 
 Inspect the new assets before writing. Choose a concrete problem the characters can encounter and a visible result the product can demonstrate. Work backward from that result to the opening question, actions, dialogue, reactions and CTA. If swapping the product name would leave the scene equally convincing, rewrite it around something specific the supplied material shows.
 
-Write a premise, complete script and [shot list](references/production.md#new-story-and-shot-list) for each requested version before generating footage. Let the new action and speech determine shots, order and timing. Give open-ended variants distinct situations or demonstrations. Honor a narrower request such as two hooks for the same story. Stop at the requested deliverable for planning-only work.
+Write a premise, complete script and [shot list](references/production.md#new-story-and-shot-list) for each requested version before generating footage. Let the new action and speech determine shots, order and timing. Plan [sound cues](references/sound-design.md#plan-the-new-soundtrack) on that timeline. If the reference has no background music, keep the new ad music-free unless the user requests it. Give open-ended variants distinct situations or demonstrations. Honor a narrower request such as two hooks for the same story. Stop at the requested deliverable for planning-only work.
 
 ## 4. Produce and review
 
 Follow the [shot and voice workflow](references/production.md#shot-and-voice-workflow). Generate new character shots for the script using the actual visual and speaker references. Verify one representative performance against the reference for appearance, setting, timbre and lip sync before extending production. A text description alone cannot establish continuity.
 
-Retrieve the resulting media and assemble it with local FFmpeg. Keep the source assets, captions, audio tracks and rerunnable edit script with the rendered ad so the project remains editable. Use the installed `hypit` skill and its setup instructions only when the user explicitly requests Hypit.
+Retrieve the resulting media and assemble it with local FFmpeg. [Source and mix the planned sound cues](references/sound-design.md#produce-the-cues) against the actual performances and picture before the caption composite. Keep the source assets, captions, audio tracks and rerunnable edit script with the rendered ad so the project remains editable. Use the installed `hypit` skill and its setup instructions only when the user explicitly requests Hypit.
 
 Use [HyperFrames overlay authoring](references/captions.md) for all captions and motion graphics, including static captions, callouts and overlays in ads without narration. Match the reference: keep static text still unless the brief calls for animation. Align spoken captions to the final voice, render the transparent overlay, then use FFmpeg to composite it once over the clean picture with the final mix. Deliver the editable HyperFrames project and assets, plus the timed SRT and base-style ASS for captioned ads. Honor an explicit caption-free or sidecar-only request.
 

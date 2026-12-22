@@ -17,9 +17,11 @@ Assign each participant a stable role label. Link it to clear source frames, sce
 
 Start each variant with the product asset and the specific result it can prove. Describe what a character wants, what they try, what changes on screen and how that result motivates the next line or action. Give each shot a time on the new timeline. Keep source timecodes in the reference notes.
 
-| New shot and time | Character action and framing | Speaker and exact line | Product asset and visible result | Picture and audio sources |
-|---|---|---|---|---|
-| … | … | … | … | New take, speaker reference, product insert |
+| New shot and time | Character action and framing | Speaker and exact line | Product asset and visible result | Sound cue and timing | Sources |
+|---|---|---|---|---|---|
+| … | … | … | … | … | New take, speaker reference, product insert, audio files |
+
+Use this table as the [sound cue sheet](sound-design.md#plan-the-new-soundtrack). Mark cues that span multiple shots once. Update their timings and sources after the picture and dialogue are locked.
 
 For example, a street interview about subscription costs could become a challenge to fix a typo on a finished slide. The interviewer points out the error. The designer edits the title and hands the phone back. The interviewer checks that the chart stayed in place. Use this premise only if the supplied demo supports it. The interaction gives each new shot a purpose.
 
@@ -39,4 +41,4 @@ Watch each export end-to-end with sound. Compare it side by side with the origin
 
 Inspect every frame in the first and last half-second and within half a second of each splice. Remove stray frames, clipped syllables and audio from neighboring takes. Repeat these checks after the final export. A sparse contact sheet can miss a brief change of person.
 
-Check claims, product details, spelling, CTA, caption timing and safe areas, audio balance, dimensions and duration. Report which lines and assets changed and any checks that could not be completed. Flag illustrative demos and keep simulated endorsements distinct from real customer testimony.
+Run the [final mix checks](sound-design.md#check-the-export) on each MP4. Check claims, product details, spelling, CTA, caption timing and safe areas, dimensions and duration. Report which lines and assets changed and any checks that could not be completed. Flag illustrative demos and keep simulated endorsements distinct from real customer testimony.
