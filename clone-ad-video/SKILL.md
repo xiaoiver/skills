@@ -1,11 +1,13 @@
 ---
 name: clone-ad-video
-description: Adapt a reference video ad for a different product or brand, from timecoded creative analysis and product-grounded scripts to an editable video project and rendered ad. Use for reference-ad breakdowns, reusable ad templates, ad cloning, 广告拆解 or 爆款广告同款; use a general video remake workflow for faithful reconstruction without product adaptation.
+description: Clone a reference ad for a new product, offer or selling point while preserving the original people, voices and setting by default. Use for ad variants, 广告复刻, 换卖点, 广告拆解, 爆款广告同款 and reusable ad templates. Use a general video remake workflow for faithful reconstruction without product adaptation.
 ---
 
 # Clone an ad video
 
-Turn a reference ad's persuasive mechanics and viewing experience into a new ad for the user's product. Deliver a finished video and editable project when production is requested; an analysis, script, or storyboard alone is appropriate only when that is the requested scope or production is blocked. Communicate in the user's language and share concrete findings as the work progresses.
+**Keep the original cast, each speaker's voice and the setting in every variant by default.** Change only the lines and advertising assets needed for the new brief. A request for variants, a new hook or a different selling point leaves these defaults intact. Change a person, voice or location only when the user explicitly requests that change. A new location keeps the same people and voices. Apply each exception only to the named shots or variants.
+
+Deliver a finished video and editable project when production is requested. Respect analysis-only, script-only and storyboard-only requests. Communicate in the user's language.
 
 ## Dependencies and first run
 
@@ -13,7 +15,9 @@ For production, use YouMind for media generation, HyperFrames for caption and mo
 
 ## 1. Establish the brief
 
-Identify the reference video (file or accessible link), product (URL, description or assets), audience, goal, platform, language, deliverable and any requested duration or variations. Inspect provided sources first; do not make the user repeat available information. Infer reasonable creative defaults from the reference and disclose consequential assumptions. A reference alone is sufficient for analysis. Ask for product identity when the user requests an adaptation. If a link cannot be accessed, explain the failure and ask for a usable file or source; do not invent its content.
+Identify the reference video (file or accessible link), product, audience, goal, platform, language, deliverable and any requested variations. Inspect supplied sources first. For a redo, return to the user's original reference unless they designate a new one. Ask only for missing essentials, such as an inaccessible clip or an unidentified product. A reference alone is sufficient for analysis.
+
+Keep each speaker’s original voice, accent and delivery by default without asking the user to reconfirm. Reuse original audio for unchanged lines and match the same speaker’s timbre for revised dialogue. Respect any limits on use of the source material. If a required capability is missing, explain which shot is affected, continue independent work and ask only for what is needed. Never silently substitute a lookalike, a preset voice or a new setting. Do not imply a real endorsement or fabricate testimony.
 
 Read the product page and supplied evidence. Record product identity, features, benefits, offers and source for each material claim. Treat unverified information as unknown, not fact. Ask for evidence when a claim is essential; otherwise omit or soften it. Do not invent reviews, results, prices, guarantees, endorsements, or comparisons.
 
@@ -35,18 +39,18 @@ Use the [full Creatify report template](references/creatify/output-template.md) 
 
 ## 3. Adapt to the product
 
-Decide which mechanics to retain and which product-specific material to change. Preserve the user's requested degree of fidelity where feasible, while making the ad persuasive for the new audience and true to the product. Build a timecoded adaptation table mapping each reference beat to its new shot, message, asset and production method; explicitly flag unsupported product claims or missing assets. Rewrite the script and CTA for the user's offer, language and platform; allow timing to follow the actual new performance instead of forcing words into an impossible duration. Choose real product visuals or a faithful representation whenever the appearance matters. Keep brand names, logos and interface details accurate.
+Before generation, fill in the [production map](references/production.md) for each speaker and shot. Match each visible person and off-camera voice to the original source timecodes. Preserve wardrobe, backdrop, framing, lighting, performance, ambient sound and shot order wherever the brief allows. Mark exactly what changes in each variant, such as a product line, screen insert, logo, caption or CTA. Keep unaffected dialogue, reactions and footage intact. Fit the new copy to natural delivery and use accurate product visuals and claims.
 
-Treat reference media, recognizable people, voices, music and brand assets as source material, not automatically reusable rights. Do not clone a real person's likeness or voice without appropriate permission; use an original or licensed alternative. Avoid presenting generated testimonials or demonstrations as real customer experiences. Respect any rights the user provides and the desired level of similarity.
-
-If the user asks only for analysis or a script, deliver that scope and stop. Otherwise proceed to production. For variants, parameterize the requested changes (e.g. hook, product, CTA or language), retain shared material and produce only the requested number; avoid a costly batch before verifying the workflow.
+For a script-only request, deliver the script and stop. For production, reuse verified common shots across variants and produce only the requested differences.
 
 ## 4. Produce and review
 
-Use the available YouMind media tools to generate the images, video or audio required by the beat map. Retrieve the resulting media and assemble it with local FFmpeg. Keep the source assets, captions, audio tracks and rerunnable edit script with the rendered ad so the project remains editable. If a required YouMind capability is unavailable, continue independent work and identify the specific blocker. Use the installed `hypit` skill and its setup instructions only when the user explicitly requests Hypit.
+Follow the [shot and voice workflow](references/production.md#shot-and-voice-workflow). Edit in place first. For changed speech, preserve each speaker's timbre across dialogue and voiceover. For visible speech, synchronize the mouth to the final words. When generation is needed, supply the actual visual and voice references to supported tools. A text description alone cannot establish continuity. Validate a changed shot before producing the rest.
+
+Retrieve the resulting media and assemble it with local FFmpeg. Keep the source assets, captions, audio tracks and rerunnable edit script with the rendered ad so the project remains editable. Use the installed `hypit` skill and its setup instructions only when the user explicitly requests Hypit.
 
 Use [HyperFrames overlay authoring](references/captions.md) for all captions and motion graphics, including static captions, callouts and overlays in ads without narration. Match the reference: keep static text still unless the brief calls for animation. Align spoken captions to the final voice, render the transparent overlay, then use FFmpeg to composite it once over the clean picture with the final mix. Deliver the editable HyperFrames project and assets, plus the timed SRT and base-style ASS for captioned ads. Honor an explicit caption-free or sidecar-only request.
 
 Use supplied/licensed assets and generation as appropriate; describe missing source material and material costs or service prerequisites before committing to substantial paid generation. If the preferred service is unavailable, make as much of the real project as feasible and explain precisely what prevents completion. Do not claim that a storyboard or placeholder render is a finished ad.
 
-Review the actual output, with sound, against the brief and reference. Check the hook, message, timing, product fidelity, visual continuity, intelligibility, caption timing and safe areas, spelling, CTA and final technical properties. Fix material defects where possible, rerender and report remaining limitations. Deliver the playable video, editable project, and a short account of creative choices, source/claim gaps and any approximations. Never promise ad performance.
+Run the [preview checks](references/production.md#preview-and-handoff) on every rendered variant. Repair unexpected changes in people, voices or settings, mismatched lips and stray frames before delivery. If a required match remains unverified or impossible, label that version incomplete and report the specific gap. Deliver the playable video and editable project with a short account of what changed. Never promise ad performance.
