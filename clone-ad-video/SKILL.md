@@ -7,13 +7,17 @@ description: Create a new ad story, script and shots from product materials usin
 
 **Build a fresh story around the new materials. Keep the reference cast, each speaker's voice and the setting by default.** Write new dialogue and direct new performances for that story. Change a person, voice or location only when explicitly requested, and only for the specified variants.
 
-Use the reference ad to guide identity, sound and visual style. Keep its footage and audio off the final timeline unless the user explicitly requests a recut or specifies a portion to reuse. “Adapt this video for a new selling point” and “keep the same people” both call for new shots. If the user asks to keep the original outro, reuse only that outro. Use the supplied product assets directly where the new story calls for them.
+Use the reference ad to guide identity, sound and visual style. Keep its footage and audio off the final timeline unless the user explicitly requests a recut or specifies a portion to reuse. For example, if the user asks to keep the original outro, reuse only that outro. Use the supplied product assets directly where the new story calls for them.
+
+**For revisions**, read the [revision workflow](references/production.md#revising-an-existing-ad) first. Change only the requested elements of the selected variant. Reuse the existing breakdown and script where unchanged.
 
 Deliver a finished video and editable project when production is requested. Respect analysis-only, script-only and storyboard-only requests. Communicate in the user's language.
 
 ## Dependencies and first run
 
 For production, use YouMind for media generation, HyperFrames for caption and motion design, and FFmpeg for the final composite by default. Go straight to this workflow without asking the user to choose a backend. Run `bash <skill-dir>/scripts/check-env.sh` and follow [setup](references/setup.md) for the YouMind tools available in the current environment. Skip Hypit profiles, HypiHub credentials and login on this path. Honor an explicitly requested alternative. Analysis-only requests go straight to reference analysis.
+
+**Prefer Nano Banana for image generation and editing**, including character references, backgrounds, storyboards and keyframes. On YouMind, explicitly select Nano Banana 3 (`model: "gemini-nano-banana-3"`, `outputType: "image"`) in `media_generate_image` when supported. Check the live schema and prefer another compatible Nano Banana model before GPT Image. Avoid `auto` when it could silently switch families. Honor an explicit model choice. If no Nano Banana model can do the job, explain the limitation and disclose any fallback before using it. This preference applies only to still images.
 
 ## 1. Establish the brief
 
