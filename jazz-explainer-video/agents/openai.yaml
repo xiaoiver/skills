@@ -1,0 +1,4 @@
+interface:
+  display_name: "爵士一百年 · 竖屏音乐解说"
+  short_description: "从真实录音和档案做中文爵士乐短片，含听辨、配音、拼贴动效和小红书封面"
+  default_prompt: "用 $jazz-explainer-video 继续《爵士一百年》，先做一段能听出区别的竖屏开场，沿用黑底档案拼贴和夜班听友。"

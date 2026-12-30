@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="zh-Hans"><head><meta charset="utf-8">
+<title>@@TITLE@@</title>
+<link rel="stylesheet" href="assets/font/index.css">
+<style>
+  * { margin:0; padding:0 }
+  body, canvas { background:#0c0d15 }
+  #root { position:relative; width:1080px; height:1920px; overflow:hidden }
+  canvas { position:absolute; inset:0 }
+</style>
+<script src="assets/gsap.min.js"></script></head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="@@TIME@@" data-width="1080" data-height="1920" data-fps="30">
+  <canvas id="film" class="clip" width="1080" height="1920" data-start="0" data-duration="@@TIME@@" data-track-index="0"></canvas>
+  @@TRACKS@@
+</div>
+<script src="assets/plan.js"></script>
+<script src="assets/art.js"></script>
+</body></html>

@@ -1,0 +1,25 @@
+{
+  "title": "跟着唱片打拍子 · 无声排版样张",
+  "scenes": [
+    {
+      "frames": 120,
+      "art": "record",
+      "head": "听一段，",
+      "accent": "点点头。",
+      "tag": "SIDE A"
+    },
+    {
+      "frames": 120,
+      "art": "beats",
+      "head": "刚才，",
+      "accent": "点在哪一拍？",
+      "tag": "拍点示意",
+      "beats": [24, 48, 72, 96]
+    }
+  ],
+  "captions": [
+    {"start": 12, "end": 84, "text": "跟着乐队点点头。", "focus": "点头", "at": 55},
+    {"start": 132, "end": 224, "text": "这次，留意你点头的位置。", "focus": "位置", "at": 190}
+  ],
+  "audio": []
+}
