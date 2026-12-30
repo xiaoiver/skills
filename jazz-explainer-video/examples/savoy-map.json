@@ -1,0 +1,19 @@
+{
+  "width": 920, "height": 1124, "fps": 30, "frames": 150,
+  "geojson": "base.geojson",
+  "credit": "NYC Open Data · U.S. Census Bureau · Modern geography",
+  "focus": "Manhattan",
+  "camera": [
+    {"frame": 0,   "center": [-73.9382338,40.8175662], "zoom": 10.1, "offset": [66,-227]},
+    {"frame": 19,  "center": [-73.9382338,40.8175662], "zoom": 10.1, "offset": [66,-227]},
+    {"frame": 68,  "center": [-73.9382338,40.8175662], "zoom": 12.4, "offset": [77,-181]},
+    {"frame": 107, "center": [-73.9382338,40.8175662], "zoom": 15.96, "offset": [89,-130]}
+  ],
+  "marks": {
+    "midtown": [-73.9775,40.764],
+    "park": [-73.9655,40.7825],
+    "start": [-73.938459827371,40.817257315135],
+    "end": [-73.938007747129,40.817875021035],
+    "block": [-73.93823378725,40.817566168085]
+  }
+}
